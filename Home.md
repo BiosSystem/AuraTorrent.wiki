@@ -29,6 +29,7 @@
 | [🛠️ Development](Development) | Dev setup, project structure, contributing |
 | [❓ FAQ](FAQ) | Common questions & troubleshooting |
 | [📋 Changelog](Changelog) | Version history |
+| [🔒 Security](Security) | Security architecture, sandboxing, guidelines |
 
 ---
 
@@ -77,10 +78,12 @@ Unlike the standard qBittorrent WebUI or even most alternatives, AuraTorrent shi
 
 ---
 
-## 🔒 Recent Security & UI Enhancements
+## 🔒 Security Fixes & Information
 - **Zero-Vulnerability Baseline**: Continuously audited dependencies ensure `npm audit` reports 0 vulnerabilities.
-- **Neon Green UI Overhaul**: Fixed all alignment issues on the Login page and Dashboard, strictly enforcing the `#00FF72` neon green theme.
-- **VueTorrent Parity**: Includes upstream security fixes and UI patches ported directly from the latest VueTorrent PRs.
+- **Strict WebUI Sandboxing**: Enforces restricted browser-level API execution and local storage scopes.
+- **VueTorrent Parity**: Includes upstream security fixes and UI patches ported directly from the latest VueTorrent pull requests.
+
+For detailed security guidelines and disclosure policies, see the [Security Architecture](Security) page.
 
 ## 📊 Feature Matrix Comparison
 

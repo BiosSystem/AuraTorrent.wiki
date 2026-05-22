@@ -30,6 +30,7 @@
 | [❓ FAQ](FAQ) | Common questions & troubleshooting |
 | [📋 Changelog](Changelog) | Version history |
 | [🔒 Security](Security) | Security architecture, sandboxing, guidelines |
+| [⚙️ Workflows](Workflow-How-To) | GitHub Actions workflows guide, building & releases |
 
 ---
 

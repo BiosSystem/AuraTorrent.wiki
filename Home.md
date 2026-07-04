@@ -14,7 +14,7 @@
 
 ---
 
-**AuraTorrent** is a beautiful, lightning-fast, open-source WebUI for [qBittorrent](https://www.qbittorrent.org/). Built on **Vue 3**, **Vite**, and **TypeScript**, it reimagines the seedbox experience with dynamic scheduling, real-time telemetry HUDs, a live theme editor, and deep customization — all wrapped in a glassmorphic design language.
+**AuraTorrent** is a beautiful, lightning-fast, open-source WebUI for [qBittorrent](https://www.qbittorrent.org/). Built on **Vue 3**, **Vite**, and **TypeScript**, it reimagines the seedbox experience with dynamic scheduling, real-time telemetry HUDs, a live theme editor, and deep customization - all wrapped in a glassmorphic design language.
 
 ---
 
@@ -22,7 +22,7 @@
 
 | Page | Description |
 |---|---|
-| [🏠 Home](Home) | You are here — overview, badges, quick links |
+| [🏠 Home](Home) | You are here - overview, badges, quick links |
 | [📦 Installation](Installation) | qBittorrent setup, Docker, nightly builds |
 | [⚙️ Configuration](Configuration) | All settings, environment variables, options |
 | [✨ Features](Features) | SpeedTicker, BandwidthScheduler, ThemeLab, B-I-O-S HUD |
@@ -41,8 +41,8 @@ Unlike the standard qBittorrent WebUI or even most alternatives, AuraTorrent shi
 | Feature | Description |
 |---|---|
 | **⚡ Speed Ticker HUD** | Press `Ctrl+Shift+T` to summon a floating, always-on-top sparkline graph of live I/O speeds |
-| **📊 Bandwidth Scheduler Matrix** | A 7×24 visual heatmap to paint your bandwidth schedule — the UI auto-throttles qBittorrent |
-| **🎨 AuraTheme Engine** | Live CSS variable editor — tweak glassmorphism, neon glow, and accent colors, then export to JSON |
+| **📊 Bandwidth Scheduler Matrix** | A 7×24 visual heatmap to paint your bandwidth schedule - the UI auto-throttles qBittorrent |
+| **🎨 AuraTheme Engine** | Live CSS variable editor - tweak glassmorphism, neon glow, and accent colors, then export to JSON |
 | **🖥️ B-I-O-S Easter Egg** | Type `B`, `I`, `O`, `S` anywhere to unlock the BiosSystem Kernel Diagnostic HUD |
 | **📱 PWA Support** | Install as a native app on iOS, Android, or desktop |
 | **🔄 Multi-Daemon Switcher** | Connect and switch between multiple qBittorrent instances |

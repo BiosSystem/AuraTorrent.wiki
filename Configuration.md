@@ -50,7 +50,7 @@ Access all UI settings from the sidebar gear icon or navigate directly to **Sett
 | **Use Binary Size** | Boolean | `false` | Use binary (KiB, MiB) vs decimal (KB, MB) for sizes |
 | **Show Speed in Tab Title** | Boolean | `false` | Prefix the browser tab title with current DL/UL speed |
 | **Tab Title Mode** | Select | `Default` | `Default`, `Global Speed`, `First Torrent Status`, `Custom` |
-| **Custom Title** | String | — | Used when Tab Title Mode is `Custom` |
+| **Custom Title** | String | - | Used when Tab Title Mode is `Custom` |
 | **Pagination Size** | Number | `15` | Torrents per page (-1 for infinite scroll) |
 | **Expand Content by Default** | Boolean | `true` | Auto-expand file tree in TorrentDetail |
 | **Display Graph Limits** | Boolean | `true` | Show speed limit lines on the speed graph |
@@ -70,7 +70,7 @@ Access all UI settings from the sidebar gear icon or navigate directly to **Sett
 | **Show Shutdown Button** | Boolean | `false` | Show a qBittorrent shutdown button in the navbar |
 | **Fetch External IP Info** | Boolean | `false` | Fetch and display external IP geolocation info in the sidebar |
 | **Use ID for RSS Links** | Boolean | `false` | Use item ID instead of URL for RSS feed links |
-| **Logout URL** | String | — | Custom URL for logout (useful for reverse proxy auth setups) |
+| **Logout URL** | String | - | Custom URL for logout (useful for reverse proxy auth setups) |
 | **Default Torrent Detail Tab** | Select | `Last Opened` | Which tab opens by default in TorrentDetail |
 
 ---
@@ -118,10 +118,10 @@ AuraTorrent ships three built-in dark themes and two light themes. All are imple
 
 | Theme ID | Mode | Description |
 |---|---|---|
-| `DarkRedesigned` | Dark | Default dark theme — deep navy with neon green accents |
+| `DarkRedesigned` | Dark | Default dark theme - deep navy with neon green accents |
 | `DarkLegacy` | Dark | Classic dark theme ported from VueTorrent |
 | `OLED` | Dark | Pure black background for AMOLED displays |
-| `LightRedesigned` | Light | Default light theme — clean whites with accent colors |
+| `LightRedesigned` | Light | Default light theme - clean whites with accent colors |
 | `LightLegacy` | Light | Classic light theme ported from VueTorrent |
 
 ### AuraTheme Engine (Live Editor)
@@ -159,12 +159,12 @@ The sidebar contains orderable widgets. Drag to reorder in **Settings → Sideba
 
 AuraTorrent exposes the full qBittorrent preference API through **Settings → qBittorrent**. These settings are sent directly to the qBit API (`/api/v2/app/setPreferences`) and include:
 
-- **Connection** — ports, UPnP, DHT, PeX, LSD, encryption
-- **Speed** — global upload/download limits, alternative speed mode
-- **BitTorrent** — seeding goals, auto-torrent management
-- **RSS** — fetch interval, article limits, auto-downloading rules
-- **Web UI** — API key (qBittorrent 5.2.0+), HTTPS, IP filter
-- **Advanced** — network interface, disk I/O, cache size, I2P settings
+- **Connection** - ports, UPnP, DHT, PeX, LSD, encryption
+- **Speed** - global upload/download limits, alternative speed mode
+- **BitTorrent** - seeding goals, auto-torrent management
+- **RSS** - fetch interval, article limits, auto-downloading rules
+- **Web UI** - API key (qBittorrent 5.2.0+), HTTPS, IP filter
+- **Advanced** - network interface, disk I/O, cache size, I2P settings
 
 ---
 

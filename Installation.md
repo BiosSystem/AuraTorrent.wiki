@@ -35,7 +35,7 @@ Or download directly from the [Releases page](https://github.com/BiosSystem/Aura
 ### Step 2: Extract the Archive
 
 ```bash
-# Linux / macOS — extract to a directory qBittorrent can access
+# Linux / macOS - extract to a directory qBittorrent can access
 unzip auratorrent.zip -d /opt/auratorrent
 
 # Windows (PowerShell)
@@ -171,7 +171,7 @@ AuraTorrent is a full Progressive Web App. Once running in your browser, install
 ## Connecting to a Remote qBittorrent
 
 ### Same-Machine Setup
-Navigate to `http://localhost:8080` — no extra configuration needed.
+Navigate to `http://localhost:8080` - no extra configuration needed.
 
 ### Remote / Seedbox Setup
 

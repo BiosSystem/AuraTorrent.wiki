@@ -15,22 +15,22 @@ The **Speed Ticker** is a floating, always-on-top overlay that displays real-tim
 | **Toggle on/off** | `Ctrl + Shift + T` |
 | **Dismiss** | `Ctrl + Shift + T` again |
 
-The HUD is non-interactive (`pointer-events: none`) — clicks pass straight through it to the UI below.
+The HUD is non-interactive (`pointer-events: none`) - clicks pass straight through it to the UI below.
 
 ### What It Shows
 
-- **↓ DL** — Current download speed (formatted in bytes/s or bits/s depending on your `useBitSpeed` setting)
-- **↑ UL** — Current upload speed
-- **SVG Sparkline Graph** — A 40-point rolling history graph with download speed in cyan (`#00d4ff`) and upload speed in purple (`#a78bfa`)
-- **Auto-scaling Y-axis** — The graph normalizes to the current maximum speed in the 40-point window
+- **↓ DL** - Current download speed (formatted in bytes/s or bits/s depending on your `useBitSpeed` setting)
+- **↑ UL** - Current upload speed
+- **SVG Sparkline Graph** - A 40-point rolling history graph with download speed in cyan (`#00d4ff`) and upload speed in purple (`#a78bfa`)
+- **Auto-scaling Y-axis** - The graph normalizes to the current maximum speed in the 40-point window
 
 ### Technical Details
 
 The component (`SpeedTicker.vue`) implements:
 - A `keydown` listener registered globally via `window.addEventListener` on mount
-- A Pinia `storeToRefs` watcher on `maindataStore.serverState` — the live sync object from `/api/v2/sync/maindata`
+- A Pinia `storeToRefs` watcher on `maindataStore.serverState` - the live sync object from `/api/v2/sync/maindata`
 - A circular `Array(40)` for each stream, with `.shift()` + `.push()` on each sync cycle
-- An SVG `<path>` built with `M`/`L` commands — `getPath(data)` maps `(index, value)` to `(x, y)` coordinates on a `200×40` viewBox
+- An SVG `<path>` built with `M`/`L` commands - `getPath(data)` maps `(index, value)` to `(x, y)` coordinates on a `200×40` viewBox
 
 ```ts
 function getPath(data: number[]) {
@@ -122,9 +122,9 @@ Go to **Settings → Theme Lab**.
 
 | Theme | Description |
 |---|---|
-| **Dark Redesigned** | Deep navy/slate with `#00ff72` neon green — the signature AuraTorrent look |
-| **Dark Legacy** | Classic VueTorrent dark — muted blues and grays |
-| **OLED** | Pure `#000000` background for AMOLED displays — maximum power savings |
+| **Dark Redesigned** | Deep navy/slate with `#00ff72` neon green - the signature AuraTorrent look |
+| **Dark Legacy** | Classic VueTorrent dark - muted blues and grays |
+| **OLED** | Pure `#000000` background for AMOLED displays - maximum power savings |
 | **Light Redesigned** | Clean whites and soft blues |
 | **Light Legacy** | Classic VueTorrent light theme |
 
@@ -161,7 +161,7 @@ The **BiosSystem Kernel Diagnostic HUD** is a hidden overlay that pays homage to
 Type the four letters **`B`**, **`I`**, **`O`**, **`S`** anywhere in the UI (in any order as long as they're the last 4 keys pressed consecutively). The HUD will appear with a toast notification:
 
 ```
-⚡ BiosSystem Kernel HUD — Active
+⚡ BiosSystem Kernel HUD - Active
 ```
 
 Click anywhere on the HUD to dismiss it, or type `BIOS` again to toggle it off.
@@ -170,12 +170,12 @@ Click anywhere on the HUD to dismiss it, or type `BIOS` again to toggle it off.
 
 | Field | Description |
 |---|---|
-| **KERNEL** | Always shows `VALIDATED` — a nod to the BiosSystem brand |
-| **ENCRYPTION** | Always shows `AES-256` — referencing qBittorrent's encryption capabilities |
+| **KERNEL** | Always shows `VALIDATED` - a nod to the BiosSystem brand |
+| **ENCRYPTION** | Always shows `AES-256` - referencing qBittorrent's encryption capabilities |
 | **TORRENTS** | Live count of torrents in your queue |
 | **↓ DOWNLOAD** | Real-time download speed (from `serverState.dl_info_speed`) |
 | **↑ UPLOAD** | Real-time upload speed (from `serverState.up_info_speed`) |
-| **ENGINE** | Always shows `VUE 3 + VITE` — the tech stack powering the UI |
+| **ENGINE** | Always shows `VUE 3 + VITE` - the tech stack powering the UI |
 
 ### Visual Design
 
@@ -198,7 +198,7 @@ window.addEventListener('keydown', e => {
     keyBuffer = ''
     showBiosHud.value = !showBiosHud.value
     toast[showBiosHud.value ? 'success' : 'info'](
-      showBiosHud.value ? '⚡ BiosSystem Kernel HUD — Active' : 'HUD Dismissed',
+      showBiosHud.value ? '⚡ BiosSystem Kernel HUD - Active' : 'HUD Dismissed',
       { toastId: 'bios-hud', autoClose: 2000 }
     )
   }
@@ -229,7 +229,7 @@ On supported platforms (Chrome on Android, desktop Chrome/Edge), AuraTorrent reg
 2. Automatically open the **Add Torrent Dialog** with the file pre-loaded
 
 ```ts
-// From App.vue — PWA Launch Queue Consumer
+// From App.vue - PWA Launch Queue Consumer
 win.launchQueue?.setConsumer(launchParams => {
   if (launchParams.files && launchParams.files.length) {
     void Promise.all(

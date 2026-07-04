@@ -43,8 +43,8 @@ The dev server starts at `http://localhost:3000` by default and proxies all `/ap
 ```
 AuraTorrent/
 ├── src/
-│   ├── App.vue                 # Root Vue component — global listeners, BIOS HUD, SpeedTicker
-│   ├── main.ts                 # App entry point — Pinia, Vuetify, vue-router, vue-i18n setup
+│   ├── App.vue                 # Root Vue component - global listeners, BIOS HUD, SpeedTicker
+│   ├── main.ts                 # App entry point - Pinia, Vuetify, vue-router, vue-i18n setup
 │   ├── components/
 │   │   ├── AddPanel.vue        # Floating "Add Torrent" quick-access panel
 │   │   ├── DnDZone.vue         # Drag-and-drop zone for .torrent files
@@ -86,7 +86,7 @@ AuraTorrent/
 │   │       ├── IProvider.ts    # TypeScript interface for the qBit API
 │   │       ├── QbitProvider.ts # Real qBittorrent API implementation (axios)
 │   │       ├── MockProvider.ts # Mock implementation with fake data (58k LOC)
-│   │       └── index.ts        # Provider factory — switches between real/mock
+│   │       └── index.ts        # Provider factory - switches between real/mock
 │   ├── stores/                 # Pinia store modules
 │   │   ├── vuetorrent.ts       # 🏠 Main UI settings store (persisted to localStorage)
 │   │   ├── maindata.ts         # Live sync data from qBittorrent
@@ -324,7 +324,7 @@ This runs `vue-tsc` (type check) followed by `vite build`. The output is placed 
 npm run build-demo
 ```
 
-Builds with `VITE_USE_MOCK_PROVIDER=true` baked in — useful for deploying a live demo without a real qBittorrent backend.
+Builds with `VITE_USE_MOCK_PROVIDER=true` baked in - useful for deploying a live demo without a real qBittorrent backend.
 
 ---
 

@@ -16,7 +16,7 @@ Yes, completely free and open source under the **GPL-3.0 license**.
 
 ### Does AuraTorrent replace qBittorrent?
 
-No. AuraTorrent is only the **web user interface**. qBittorrent must be installed and running — AuraTorrent communicates with it via the official qBittorrent WebUI API.
+No. AuraTorrent is only the **web user interface**. qBittorrent must be installed and running - AuraTorrent communicates with it via the official qBittorrent WebUI API.
 
 ### What version of qBittorrent is supported?
 
@@ -26,7 +26,7 @@ No. AuraTorrent is only the **web user interface**. qBittorrent must be installe
 | 5.0.x | ✅ Fully supported |
 | 5.1.x | ✅ Fully supported (cookies manager, forced state, external IP) |
 | 5.2.0+ | ✅ Fully supported (API key authentication) |
-| < 4.4 | ⚠️ Limited — some features unavailable |
+| < 4.4 | ⚠️ Limited - some features unavailable |
 
 ### Can I use AuraTorrent on mobile?
 
@@ -64,7 +64,7 @@ Double-check that **"Use alternative Web UI"** is checked in qBittorrent **Optio
 
 ## Authentication & Login Issues
 
-### I can't log in — password not accepted
+### I can't log in - password not accepted
 
 The default qBittorrent credentials are `admin` / `adminadmin`. If you've changed them and forgotten, you'll need to reset via the qBittorrent desktop app or by editing `qBittorrent.conf`.
 
@@ -73,7 +73,7 @@ The default qBittorrent credentials are `admin` / `adminadmin`. If you've change
 This is often a cookie/session issue with reverse proxies. Ensure your reverse proxy:
 1. Passes the `Host` header correctly: `proxy_set_header Host $host;`
 2. Does **not** strip cookies
-3. Uses a consistent scheme (http vs https) — mixing causes SameSite cookie issues
+3. Uses a consistent scheme (http vs https) - mixing causes SameSite cookie issues
 
 ### "Checking auth status" toast keeps appearing
 
@@ -104,7 +104,7 @@ Type the four letters **B**, **I**, **O**, **S** in sequence on your keyboard (t
 
 1. Make sure the scheduler is **enabled** (there's a master toggle)
 2. Verify the current time falls within a scheduled interval
-3. Check that AuraTorrent is open in a browser tab — the scheduler runs client-side
+3. Check that AuraTorrent is open in a browser tab - the scheduler runs client-side
 4. Verify qBittorrent is responding to API calls (check the browser console for errors)
 
 > **Note:** The scheduler runs entirely in the browser tab. If you close the tab, scheduling stops. For persistent scheduling, consider qBittorrent's built-in scheduler in **Options → Speed**.
@@ -128,7 +128,7 @@ Settings for i2p are exposed in **Settings → qBittorrent → Advanced** (for q
 ### The dashboard feels slow with many torrents
 
 Try these optimizations:
-- Reduce the **Refresh Interval** (it defaults to 2000ms — increasing it to 5000ms reduces API load)
+- Reduce the **Refresh Interval** (it defaults to 2000ms - increasing it to 5000ms reduces API load)
 - Enable **Infinite Scroll** if you have many torrents (or reduce **Pagination Size**)
 - Disable unused sidebar widgets
 - Use **Table View** instead of Grid view for large collections
@@ -155,7 +155,7 @@ location.reload()
 
 ### Text is overflowing or not displaying correctly
 
-Check your browser zoom level (should be 100%). AuraTorrent is designed for 1x zoom. Some long strings (comments, paths) now have word-wrap applied — ensure you're on the latest version.
+Check your browser zoom level (should be 100%). AuraTorrent is designed for 1x zoom. Some long strings (comments, paths) now have word-wrap applied - ensure you're on the latest version.
 
 ### The sidebar filters aren't updating after adding a tag/category
 
@@ -168,12 +168,12 @@ This is a sync issue. Try clicking the **Refresh** button or waiting for the nex
 ### The PWA install option isn't appearing
 
 - Must be served over **HTTPS** (or `localhost`) for PWA install to be available
-- Chrome requires a valid manifest + service worker — both are included in AuraTorrent's build
+- Chrome requires a valid manifest + service worker - both are included in AuraTorrent's build
 - On iOS, PWA install is only available in Safari (not Chrome on iOS)
 
 ### After updating AuraTorrent, I still see the old version
 
-Hard-refresh your browser: **`Ctrl + Shift + R`** (Windows/Linux) or **`Cmd + Shift + R`** (macOS). For PWA installs, the service worker needs to update — close all tabs and reopen.
+Hard-refresh your browser: **`Ctrl + Shift + R`** (Windows/Linux) or **`Cmd + Shift + R`** (macOS). For PWA installs, the service worker needs to update - close all tabs and reopen.
 
 ### Paste (`Ctrl+V`) isn't working in some input fields
 
